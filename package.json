@@ -1,0 +1,30 @@
+{
+  "name": "audio-to-video",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+
+  "bin": {
+    "audio-to-video": "index.js"
+
+  },
+
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akiraak/audio-to-video.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/akiraak/audio-to-video/issues"
+  },
+  "homepage": "https://github.com/akiraak/audio-to-video#readme",
+  "dependencies": {
+    "commander": "^14.0.2",
+    "text-on-image": "github:akiraak/text-on-image"
+  }
+}
